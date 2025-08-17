@@ -1,0 +1,13 @@
+# data/controls.yaml  (example)
+- control_id: AC-001
+  title: MFA + Admin restriction + Central sign-in logging
+  content: >
+    Enforce MFA; restrict admin privileges; unique IDs; role-based access;
+    central sign-in logs (immutable 12 months) and alert on anomalous admin actions.
+    Evidence: SIEM dashboard, policy, sample log export.
+  frameworks: ["ISO27001:A.5.15","ISO27001:A.8.15","CDR:Schedule2:Req1","CDR:SecurityProfile","APRA:CPS234:Controls/Testing/Incident","ITGC:Access/Operations"]
+  categories: ["access_control","logging","monitoring"]
+  evidence_type: automated
+  source_url: "https://www.cdr.gov.au/for-providers/it-requirements-data-recipients"
+  updated_at: "2025-08-17"
+  automated_score: 1

@@ -1,0 +1,16 @@
+[project]
+name = "compliance-rag"
+version = "0.1.0"
+description = "A project for RAG for compliance."
+requires-python = ">=3.10"
+dependencies = ["semantic-kernel[qdrant]>=1.35.3", "openai", "python-dotenv"]
+
+[tool.pyright]
+pythonVersion = "3.12"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["compliance_rag*"]

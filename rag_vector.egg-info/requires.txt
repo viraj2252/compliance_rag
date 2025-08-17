@@ -1,0 +1,8 @@
+semantic-kernel>=1.34
+pypdf
+unstructured
+python-dotenv
+
+[pinecone]
+semantic-kernel[pinecone]
+pinecone-client
